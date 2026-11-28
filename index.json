@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T17:28:54Z",
+  "generated": "2026-11-28T17:43:38Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -610,6 +610,24 @@
       "short_title": "Intercessory Prayer",
       "category": "lord",
       "file": "akathist-intercessory-prayer.html"
+    },
+    {
+      "title": "Akathist Hymn to the Ascension of our Lord Jesus Christ",
+      "short_title": "The Ascension",
+      "category": "feast",
+      "file": "akathist-ascension.html"
+    },
+    {
+      "title": "Akathist to Saints Raphael, Nicholas and Irene",
+      "short_title": "Ss. Raphael, Nicholas and Irene",
+      "category": "saint",
+      "file": "akathist-ss-raphael-nicholas-and-irene.html"
+    },
+    {
+      "title": "Akathist Hymn to the Holy Great Martyr Euphemia the All-Praised",
+      "short_title": "St. Euphemia the Great Martyr",
+      "category": "saint",
+      "file": "akathist-st-euphemia-the-great-martyr.html"
     }
   ],
   "paraklesis": [
@@ -742,6 +760,16 @@
       "short_title": "Repentance to Our Lord Jesus Christ",
       "file": "canon-canon-of-repentance-to-our-lord-jesus-christ.html",
       "listen": "https://www.youtube.com/watch?v=TsfTPiiOBQU"
+    },
+    {
+      "title": "Canon of Prayer to the Holy Prophet Daniel",
+      "short_title": "St. Daniel the Prophet",
+      "file": "canon-canon-of-prayer-to-the-holy-prophet-daniel.html"
+    },
+    {
+      "title": "Canon to the Holy Equal to the Apostles, Mary Magdalene",
+      "short_title": "St. Mary Magdalene",
+      "file": "canon-canon-to-st-mary-magdalene.html"
     }
   ]
 }
