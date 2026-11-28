@@ -224,7 +224,7 @@ let currentService = null; // for day pages
 let returnToCompline = false, returnToSearch = false;
 let pendingFind = null, pendingPrint = false;
 let sections = [];
-let findMatches = [], findIdx = 0;
+let findMatches = [], findIdx = 0, lastFindQuery = '';
 let searchGen = 0, currentQuery = '';
 let wakeLock = null;
 
@@ -781,12 +781,30 @@ async function onPageFinished(){
     frame().contentWindow.addEventListener('scroll',
       () => scheduleScrollSave(frame().contentWindow.scrollY), {passive:true});
   }catch(e){}
-  if (pendingFind){ const q = pendingFind; pendingFind = null; findInPage(q); }
+  if (pendingFind){ const q = pendingFind; pendingFind = null; lastFindQuery = q; findInPage(q); }
   else restoreScroll();
   if (pendingPrint){ pendingPrint = false; printCurrent(); }
 }
 
 // ---------- find in page ----------
+function showFindDialog(){
+  openSheet('Find in page',
+    '<div class="sheet-body"><input type="text" id="find-input" ' +
+    'placeholder="Find in page" value="' + esc(lastFindQuery) + '"></div>',
+    [{label:'Cancel', fn:closeSheet},
+     {label:'Find', fn(){
+       const q = $('find-input').value.trim();
+       closeSheet();
+       if (q){ lastFindQuery = q; findInPage(q); }
+     }}]);
+  const inp = $('find-input');
+  if (inp){ inp.focus(); inp.select();
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'Enter'){ const q = inp.value.trim(); closeSheet();
+        if (q){ lastFindQuery = q; findInPage(q); } }
+    });
+  }
+}
 function hideFindBar(){ $('find-bar').hidden = true; clearFind(); }
 function clearFind(){
   findMatches = []; findIdx = 0;
@@ -949,7 +967,8 @@ function showReaderMenu(){
     {label:'Larger text', fn:() => setZoom(10)},
     {label:'Smaller text', fn:() => setZoom(-10)},
     {label:'Reset reading options', fn:resetReadingPrefs},
-    {label:'Audio link…', fn:showAudioLinkDialog}
+    {label:'Audio link…', fn:showAudioLinkDialog},
+    {label:'Find in page…', fn:showFindDialog}
   ]);
 }
 function showSectionsDialog(){
