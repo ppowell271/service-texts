@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T20:39:41Z",
+  "generated": "2026-11-28T22:39:35Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -628,6 +628,12 @@
       "short_title": "St. Euphemia the Great Martyr",
       "category": "saint",
       "file": "akathist-st-euphemia-the-great-martyr.html"
+    },
+    {
+      "title": "Akathist to St. Thomas the Apostle",
+      "short_title": "St. Thomas the Apostle",
+      "category": "saint",
+      "file": "akathist-st-thomas-the-apostle.html"
     }
   ],
   "paraklesis": [
