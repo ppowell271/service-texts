@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T17:43:38Z",
+  "generated": "2026-11-28T17:50:05Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -770,6 +770,11 @@
       "title": "Canon to the Holy Equal to the Apostles, Mary Magdalene",
       "short_title": "St. Mary Magdalene",
       "file": "canon-canon-to-st-mary-magdalene.html"
+    },
+    {
+      "title": "Canon for St. Lazarus",
+      "short_title": "St. Lazarus",
+      "file": "canon-canon-for-st-lazarus.html"
     }
   ]
 }
