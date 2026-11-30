@@ -222,6 +222,7 @@ let syncing = false;
 let cur = null;            // open page descriptor
 let currentService = null; // for day pages
 let returnToCompline = false, returnToSearch = false;
+let restoreScrollOnLoad = false; // fresh opens start at the top; restore only for Compline reload/return
 let pendingFind = null, pendingPrint = false;
 let sections = [];
 let findMatches = [], findIdx = 0, lastFindQuery = '';
@@ -612,7 +613,7 @@ function openPrayer(p){ return openStandalone('prayer', p); }
 function isCompline(p){ return p && p.file === 'prayer-small-compline.html'; }
 function openCompline(){
   const p = prayers.find(isCompline);
-  if (p){ returnToCompline = false; openPrayer(p); }
+  if (p){ returnToCompline = false; restoreScrollOnLoad = true; openPrayer(p); }
 }
 function updateSegments(){
   const map = {vespers:'seg-vespers', matins:'seg-matins', liturgy:'seg-liturgy'};
@@ -740,7 +741,7 @@ function injectBridges(){
     addTranslation(){ toast('Adding translations is not available in the web version yet.'); },
     complineReload(){
       if (cur && cur.kind === 'prayer' && isCompline(cur.item)){
-        saveScrollNow(); loadPage(cur.file);
+        saveScrollNow(); restoreScrollOnLoad = true; loadPage(cur.file);
       }
     },
     openComplineInsert(file){
@@ -782,7 +783,8 @@ async function onPageFinished(){
       () => scheduleScrollSave(frame().contentWindow.scrollY), {passive:true});
   }catch(e){}
   if (pendingFind){ const q = pendingFind; pendingFind = null; lastFindQuery = q; findInPage(q); }
-  else restoreScroll();
+  else if (restoreScrollOnLoad){ restoreScrollOnLoad = false; restoreScroll(); }
+  else { try{ frame().contentWindow.scrollTo(0, 0); }catch(e){} }
   if (pendingPrint){ pendingPrint = false; printCurrent(); }
 }
 
