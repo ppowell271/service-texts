@@ -221,7 +221,7 @@ let upcomingDate = null, thisSunday = null;
 let syncing = false;
 let cur = null;            // open page descriptor
 let currentService = null; // for day pages
-let returnToCompline = false, returnToSearch = false;
+let returnToCompline = false, returnToSearch = false, returnToRoyalHours = false;
 let restoreScrollOnLoad = false; // fresh opens start at the top; restore only for Compline reload/return
 let pendingFind = null, pendingPrint = false;
 let sections = [];
@@ -461,6 +461,7 @@ function collectFiles(root){
   }
   for (const key of ['akathists','paraklesis','prayers','canons'])
     for (const o of (root[key] || [])){ add(o.file); add(o.file.replace(/\.html$/, '.pdf')); }
+  add(root.typika_days);
   return files;
 }
 function appendSyncLog(block){
@@ -569,9 +570,18 @@ document.addEventListener('visibilitychange', () => {
 // ---------- reader ----------
 const frame = () => $('reader-frame');
 function onOpenPage(){
-  returnToCompline = false; updateReturnBar();
+  returnToCompline = false; returnToRoyalHours = false; updateReturnBar();
 }
-function updateReturnBar(){ $('return-bar').hidden = !returnToCompline; }
+function updateReturnBar(){
+  const bar = $('return-bar');
+  if (returnToRoyalHours){ bar.textContent = '← Return to Royal Hours'; bar.onclick = openRoyalHoursDay; bar.hidden = false; }
+  else if (returnToCompline){ bar.textContent = '← Return to Small Compline'; bar.onclick = openCompline; bar.hidden = false; }
+  else bar.hidden = true;
+}
+function openRoyalHoursDay(){
+  const s = sundays.find(x => x.royalHours);
+  if (s) openReader(s, 'royal_hours');
+}
 function openDay(s, service){
   if (isAntiochian() && !s.antiochian){
     toast(s.kind === 'feast'
@@ -616,6 +626,7 @@ function openParaklesis(p){ return openStandalone('paraklesis', p); }
 function openCanon(c){ return openStandalone('canon', c); }
 function openPrayer(p){ return openStandalone('prayer', p); }
 function isCompline(p){ return p && p.file === 'prayer-small-compline.html'; }
+function isTypika(p){ return p && p.file === 'prayer-typika.html'; }
 function openCompline(){
   const p = prayers.find(isCompline);
   if (p){ returnToCompline = false; restoreScrollOnLoad = true; openPrayer(p); }
@@ -736,6 +747,7 @@ function applySavedPrefs(){
   call('setComplineAkathistFile', 'compline_akathist');
   call('setComplineInsert', 'compline_insert');
   call('setComplineOptsOpen', 'compline_opts_open');
+  call('setTypikaDay', 'typika_day');
 }
 function injectBridges(){
   let win;
@@ -755,6 +767,11 @@ function injectBridges(){
       if (c){ openCanon(c); returnToCompline = true; updateReturnBar(); }
       else if (a){ openAkathist(a); returnToCompline = true; updateReturnBar(); }
       else toast("That page isn't downloaded yet — tap Sync to download it.");
+    },
+    openTypika(){
+      P.set('page_typika_day', '2026-12-24');
+      const p = prayers.find(isTypika);
+      if (p && openPrayer(p)){ returnToRoyalHours = true; updateReturnBar(); }
     }
   };
 }
@@ -774,6 +791,13 @@ async function onPageFinished(){
     }
   }
   applySavedPrefs();
+  // Typika: the page splices the day's readings in asynchronously;
+  // rebuild the jump-to-section list once they land.
+  if (cur && cur.kind === 'prayer' && isTypika(cur.item)){
+    setTimeout(() => { try{
+      sections = [...frame().contentDocument.querySelectorAll('h2')].map(h => h.textContent.trim());
+    }catch(e){} }, 900);
+  }
   applyDarkMode(); applyZoom();
   try{
     const doc = frame().contentDocument;
@@ -899,6 +923,20 @@ function complineDefaultState(){
   if (ins && ins !== 'none') return false;
   return true;
 }
+function typikaDefaultState(){
+  const day = P.get('page_typika_day');
+  if (day !== null){
+    const dates = sundays.map(s => s.date).sort();
+    const today = new Date(); today.setHours(0,0,0,0);
+    const def = dates.find(d => new Date(d + 'T00:00:00') >= today) || dates[dates.length - 1];
+    if (day !== def) return false;
+  }
+  const patron = P.get('page_patron');
+  if (patron !== null && patron !== 'st-innocent') return false;
+  const source = P.get('page_source');
+  if (source !== null && source !== 'oca') return false;
+  return true;
+}
 function printCurrent(){
   try{ frame().contentWindow.focus(); frame().contentWindow.print(); }catch(e){}
 }
@@ -907,6 +945,7 @@ function onPdf(){
   let def = true;
   if (cur.kind === 'day') def = isDefaultState();
   else if (cur.kind === 'prayer' && isCompline(cur.item)) def = complineDefaultState();
+  else if (cur.kind === 'prayer' && isTypika(cur.item)) def = typikaDefaultState();
   if (def) window.open(cur.file.replace(/\.html$/, '.pdf'), '_blank');
   else printCurrent();
 }
