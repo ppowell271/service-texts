@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T19:12:39Z",
+  "generated": "2026-12-02T20:10:15Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -214,6 +214,13 @@
       "type": "feast",
       "liturgy": "2026-12-23-liturgy.html",
       "vespers": "2026-12-23-vespers.html"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Eve of the Nativity of Christ",
+      "tone": 4,
+      "type": "feast",
+      "royal_hours": "2026-12-24-royal-hours.html"
     },
     {
       "date": "2026-12-26",
