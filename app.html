@@ -266,9 +266,10 @@ function serviceFile(s, service){
   if (service === 'vespers') return s.vespers;
   if (service === 'liturgy') return s.liturgy;
   if (service === 'matins') return s.matins || null;
+  if (service === 'royal_hours') return s.royalHours || null;
   return s.hours ? s.hours[service] : null;
 }
-function hasHours(s){ return !isAntiochian() && !!s.hours; }
+function hasHours(s){ return !isAntiochian() && (!!s.hours || !!s.royalHours); }
 function hasMatins(s){
   return isAntiochian() ? !!(s.antiochian && s.antiochian.matins) : !!s.matins;
 }
@@ -276,7 +277,8 @@ function dayFile(s){ return isAntiochian() ? (s.antiochian ? s.antiochian.liturg
 function serviceName(service){
   return {vespers:'Vespers', matins:'Sunday Matins', liturgy:'Divine Liturgy',
     first:'First Hour', third:'Third Hour', sixth:'Sixth Hour',
-    ninth:'Ninth Hour', third_sixth:'Third and Sixth Hours'}[service] || 'Service';
+    ninth:'Ninth Hour', third_sixth:'Third and Sixth Hours',
+    royal_hours:'Royal Hours'}[service] || 'Service';
 }
 function nextServiceFor(service, hh, hm){
   switch(service){
@@ -305,7 +307,7 @@ function parseIndex(text){
         vespers:o.vespers, hours:o.hours || null,
         kind:o.type || (key === 'feasts' ? 'feast' : 'sunday'),
         matins:o.matins || null, listen:o.listen || null,
-        antiochian:o.antiochian || null});
+        antiochian:o.antiochian || null, royalHours:o.royal_hours || null});
     }
   }
   days.sort((a,b) => a.date < b.date ? -1 : a.date > b.date ? 1 :
@@ -452,7 +454,7 @@ function collectFiles(root){
   const add = f => { if (f) files.push(f); };
   const days = [...(root.sundays || []), ...(root.feasts || [])];
   for (const s of days){
-    const fs = [s.liturgy, s.vespers, s.matins,
+    const fs = [s.liturgy, s.vespers, s.matins, s.royalHours,
       ...Object.values(s.hours || {}), ...Object.values(s.antiochian || {})]
       .filter(Boolean);
     for (const f of fs){ add(f); add(f.replace(/\.html$/, '.pdf')); }
@@ -577,7 +579,7 @@ function openDay(s, service){
       : "Antiochian texts for this Sunday aren't available yet");
     return;
   }
-  openReader(s, service);
+  openReader(s, s.royalHours ? 'royal_hours' : service);
 }
 function openReader(s, service){
   saveScrollNow(); onOpenPage();
@@ -589,6 +591,9 @@ function openReader(s, service){
   $('seg-bar').style.display = 'flex';
   $('seg-hours').style.display = hasHours(s) ? '' : 'none';
   $('seg-matins').style.display = hasMatins(s) ? '' : 'none';
+  // Royal-Hours-only day (Dec 24): no Vespers/Liturgy segments.
+  $('seg-vespers').style.display = s.royalHours ? 'none' : '';
+  $('seg-liturgy').style.display = s.royalHours ? 'none' : '';
   updateSegments(); updateNextBar(); updateListenButton();
   navTo('reader'); requestWakeLock();
   loadPage(file);
@@ -1140,7 +1145,8 @@ $('menu-btn').onclick = showReaderMenu;
 $('seg-vespers').onclick = () => cur && openReader(cur.day, 'vespers');
 $('seg-matins').onclick = () => cur && openReader(cur.day, 'matins');
 $('seg-liturgy').onclick = () => cur && openReader(cur.day, 'liturgy');
-$('seg-hours').onclick = () => cur && showHoursDialog(cur.day);
+$('seg-hours').onclick = () => cur && (cur.day.royalHours
+  ? openReader(cur.day, 'royal_hours') : showHoursDialog(cur.day));
 $('find-prev').onclick = () => scrollToMatch(findIdx - 1);
 $('find-next').onclick = () => scrollToMatch(findIdx + 1);
 $('find-close').onclick = hideFindBar;
