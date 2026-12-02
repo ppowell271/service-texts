@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T17:58:27Z",
+  "generated": "2026-12-02T19:12:39Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -190,6 +190,30 @@
       "type": "feast",
       "liturgy": "2026-12-09-liturgy.html",
       "vespers": "2026-12-09-vespers.html"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Forefeast of the Nativity of Christ",
+      "tone": 4,
+      "type": "feast",
+      "liturgy": "2026-12-21-liturgy.html",
+      "vespers": "2026-12-21-vespers.html"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Forefeast of the Nativity of Christ",
+      "tone": 1,
+      "type": "feast",
+      "liturgy": "2026-12-22-liturgy.html",
+      "vespers": "2026-12-22-vespers.html"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Forefeast of the Nativity of Christ",
+      "tone": 4,
+      "type": "feast",
+      "liturgy": "2026-12-23-liturgy.html",
+      "vespers": "2026-12-23-vespers.html"
     },
     {
       "date": "2026-12-26",
