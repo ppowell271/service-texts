@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T20:21:36Z",
+  "generated": "2026-12-02T20:39:27Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -782,6 +782,12 @@
       "short_title": "Prayer of Azariah",
       "category": "Other Prayers",
       "file": "prayer-prayer-of-azariah.html"
+    },
+    {
+      "title": "Typika",
+      "short_title": "Typika",
+      "category": "Daily Prayers",
+      "file": "prayer-typika.html"
     }
   ],
   "canons": [
@@ -824,5 +830,6 @@
       "short_title": "St. Lazarus",
       "file": "canon-canon-for-st-lazarus.html"
     }
-  ]
+  ],
+  "typika_days": "typika-days.json"
 }
