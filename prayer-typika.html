@@ -1,0 +1,296 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Typika</title><style>:root{color-scheme:light}
+body{font-family:Georgia,serif;max-width:44em;margin:2em auto;padding:0 1em;line-height:1.55;font-size:1.12em;background:#fff;color:#1a1a1a}
+h1{font-size:1.5em} h2{font-size:1.2em;margin:1.5em 0 .35em;color:#7a1f1f}
+p{margin:.5em 0}
+.rubric{color:#a33;font-style:italic;font-size:.92em}
+footer{margin-top:3em;color:#777;font-size:.85em;border-top:1px solid #ccc;padding-top:1em}
+.sep{border:none;border-top:4px double #7a1f1f;margin:1.2em 0 .2em}
+@media print{.src-toggle,.opts-btn{display:none}}
+.src-toggle{margin:1em 0}.src-btn{font:inherit;font-size:.85em;padding:.25em .8em;margin-right:.4em;border:1px solid #7a1f1f;background:transparent;color:#7a1f1f;border-radius:1em;cursor:pointer}.src-btn.active{background:#7a1f1f;color:#fff}.src-select{font:inherit;font-size:.85em;padding:.25em .4em;border:1px solid #7a1f1f;background:#fff;color:#7a1f1f;border-radius:1em;cursor:pointer}
+.opts-btn{font:inherit;font-size:.85em;padding:.25em .9em;margin:.4em 0;border:1px solid #7a1f1f;background:transparent;color:#7a1f1f;border-radius:1em;cursor:pointer}.opts-panel{margin:.2em 0}
+.spk{font-variant:small-caps;font-weight:bold}.spk-priest{color:#7a1f1f}.spk-reader{color:#1a1a1a}
+@media print{.opts-panel{display:none}}</style></head><body>
+<h1>Typika</h1>
+<p class='rubric'>The Office of the Typika, served in place of the Divine Liturgy when no priest is present. Choose the day in Service options: the appointed Prokeimenon, Epistle, Alleluia, Gospel, and Kontakion are inserted from that day&#x27;s Liturgy.</p>
+<hr class='sep'>
+<button class='opts-btn' onclick="toggleOpts(this)">⚙ Service options ▸</button><div class='opts-panel' id='opts-panel' style='display:none'><div class='src-toggle'><span class='rubric'>Day:&nbsp;</span><select class='src-select' id='typika-day-select' onchange="setTypikaDay(this.value, true)"><option value='2026-11-13'>Friday, November 13, 2026 — St</option><option value='2026-11-14'>Saturday, November 14, 2026 — Holy and All-praised Apostle Philip</option><option value='2026-11-15'>Sunday, November 15, 2026 — 24th Sunday after Pentecost (8th of Luke)</option><option value='2026-11-16'>Monday, November 16, 2026 — Holy Apostle and Evangelist Matthew</option><option value='2026-11-21'>Saturday, November 21, 2026 — The Entrance of the Most Holy Theotokos into the Temple</option><option value='2026-11-22'>Sunday, November 22, 2026 — 25th Sunday after Pentecost (9th of Luke)</option><option value='2026-11-29'>Sunday, November 29, 2026 — 26th Sunday after Pentecost (10th of Luke)</option><option value='2026-11-30'>Monday, November 30, 2026 — Holy and All-Praised Apostle Andrew the First-Called</option><option value='2026-12-04'>Friday, December 4, 2026 — Great Martyr Barbara and Martyr Juliana</option><option value='2026-12-05'>Saturday, December 5, 2026 — Ven</option><option value='2026-12-06'>Sunday, December 6, 2026 — 27th Sunday after Pentecost (11th of Luke)</option><option value='2026-12-07'>Monday, December 7, 2026 — St</option><option value='2026-12-09'>Wednesday, December 9, 2026 — The Conception by Righteous Anna of the Most Holy Theotokos</option><option value='2026-12-13'>Sunday, December 13, 2026 — 28th Sunday after Pentecost (12th of Luke)</option><option value='2026-12-20'>Sunday, December 20, 2026 — 29th Sunday after Pentecost (13th of Luke)</option><option value='2026-12-21'>Monday, December 21, 2026 — Forefeast of the Nativity of Christ</option><option value='2026-12-22'>Tuesday, December 22, 2026 — Forefeast of the Nativity of Christ</option><option value='2026-12-23'>Wednesday, December 23, 2026 — Forefeast of the Nativity of Christ</option><option value='2026-12-24'>Thursday, December 24, 2026 — Eve of the Nativity of Christ</option><option value='2026-12-26'>Saturday, December 26, 2026 — Second Day of the Feast of the Nativity</option></select></div><div class='src-toggle'><span class='rubric'>Patron of the Temple:&nbsp;</span><select class='src-select patron-select' onchange="setPatron(this.value)"><option value='st-george'>St. George</option><option value='st-innocent' selected>St. Innocent</option><option value='st-nicholas'>St. Nicholas</option><option value='__add__'>+ Add New Saint</option></select></div><div class='src-toggle'><span class='rubric'>Scripture readings:&nbsp;</span><select class='src-select readings-select' onchange="setScriptureReading(this.value)"><option value='oca' selected>NKJV (OCA)</option><option value='KJV'>KJV</option><option value='NASB1995'>NASB (1995)</option><option value='RSV'>RSV</option><option value='__add__'>+ Add New Translation</option></select></div></div>
+<p class='rubric'>The Office of the Typica is never served alone, but either in conjunction with the Sixth Hour (during the period of the Octoechos) or with the Ninth Hour (during Great Lent and when Royal Hours are served). The Office as presented here is only used if the Divine Liturgy is not served, and only during the period of the Octoechos. The Lenten Office will be presented in a separate document.</p>
+<p><span class='spk spk-reader'>Reader:</span> Bless the Lord, O my soul. Blessed art Thou, O Lord!</p>
+<h2>Psalm 102</h2>
+<p>Bless the Lord, O my soul; and all that is within me, bless His holy Name. Bless the Lord, O my soul, and forget not all His benefits, Who forgives all your iniquity, Who heals all your diseases, Who redeems your life from the Pit, Who crowns you with steadfast love and mercy, Who satisfies you with good as long as you live so that your youth is renewed like the eagle&#x27;s. The Lord works vindication and justice for all who are oppressed. He made known His ways to Moses, His acts to the people of Israel. The Lord is merciful and gracious, slow to anger and abounding in steadfast love. He will not always chide, nor will He keep His anger forever. He does not deal with us according to our sins, nor requite us according to our iniquities. For as the heavens are high above the earth, so great is His steadfast love toward those who fear Him; as far as the east is from the west, so far does He remove our transgressions from us. As a father pities his children, so the Lord pities those who fear Him. For He knows our frame; He remembers that we are dust. As for man, his days are like grass; he flourishes like a flower of the field; for the wind passes over it, and it is gone, and its place knows it no more. But the steadfast love of the Lord is from everlasting to everlasting upon those who fear Him, and His righteousness to children&#x27;s children, to those who keep His covenant and remember to do His commandments. The Lord has established His throne in the heavens, and His Kingdom rules over all. Bless the Lord, O you His angels, you mighty ones who do His word, hearkening to the voice of His word. Bless the Lord, all His hosts, His ministers that do His will. Bless the Lord, all His works, in all places of His dominion. Bless the Lord, O my soul.</p>
+<p>Glory to the Father, and to the Son, and to the Holy Spirit.</p>
+<h2>Psalm 145</h2>
+<p>Praise the Lord, O my soul! I will praise the Lord as long as I live; I will sing praises to my God while I have being. Put not your trust in princes, in the sons of man, in whom there is no salvation. When his breath departs he returns to his earth; on that very day his plans perish. Blessed is he whose help is the God of Jacob, whose hope is in the Lord his God, Who made heaven and earth, the sea, and all that is in them; Who keeps His faith forever; Who executes justice for the oppressed; Who gives food to the hungry. The Lord sets the prisoners free; the Lord opens the eyes of the blind. The Lord lifts up those who are bowed down; the Lord loves the righteous. The Lord watches over the sojourners, He upholds the widow and the fatherless; but the way of the wicked He will bring to ruin. The Lord will reign forever, thy God, O Zion, to all generations.</p>
+<p>Now and ever and unto ages of ages. Amen.</p>
+<p>Only-begotten Son and Immortal Word of God, Who for our salvation didst will to be incarnate of the Holy Theotokos and Ever-Virgin Mary, Who without change didst become man and wast crucified, O Christ our God, trampling down death by death, Who art one of the Holy Trinity, glorified with the Father and the Holy Spirit: save us!</p>
+<h2>The Beatitudes</h2>
+<p>In Thy Kingdom, remember us, O Lord, when Thou comest in Thy Kingdom.</p>
+<p>Blessed are the poor in spirit, for theirs is the Kingdom of Heaven.</p>
+<p>Blessed are those who mourn, for they shall be comforted.</p>
+<p>Blessed are the meek, for they shall inherit the earth.</p>
+<p>Blessed are those who hunger and thirst after righteousness, for they shall be filled.</p>
+<p>Blessed are the merciful, for they shall obtain mercy.</p>
+<p>Blessed are the pure in heart, for they shall see God.</p>
+<p>Blessed are the peacemakers, for they shall be called the sons of God.</p>
+<p>Blessed are those who are persecuted for righteousness&#x27; sake, for theirs is the Kingdom of Heaven.</p>
+<p>Blessed are you when men shall revile you and persecute you, and shall say all manner of evil against you falsely for my sake.</p>
+<p>Rejoice and be exceedingly glad, for great is your reward in heaven.</p>
+<p>Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen.</p>
+<p class='rubric'>Here the Prokeimenon, the Epistle, the Alleluia, and the Gospel appointed for the day may be sung and read.</p>
+<div id='typika-readings'><!--TYPICA-READINGS--></div>
+<p>Remember us, O Lord, when Thou comest in Thy Kingdom.</p>
+<p>Remember us, O Master, when Thou comest in Thy Kingdom.</p>
+<p>Remember us, O Holy One, when Thou comest in Thy Kingdom.</p>
+<p>The heavenly choir sings Thy praises, crying: &quot;Holy, Holy, Holy, Lord of Sabaoth! Heaven and earth are full of Thy glory!&quot;</p>
+<p class='verse'><span class='speaker'>V.</span> Draw near to Him and be enlightened, and your faces shall not be ashamed.</p>
+<p>The heavenly choir sings Thy praises, crying: &quot;Holy, Holy, Holy, Lord of Sabaoth! Heaven and earth are full of Thy glory!&quot;</p>
+<p class='verse'><span class='speaker'>V.</span> Glory to the Father, and to the Son, and to the Holy Spirit.</p>
+<p>The choir of angels and archangels with all the host of heaven sings Thy praises, crying: &quot;Holy, Holy, Holy, Lord of Sabaoth! Heaven and earth are full of Thy glory!&quot;</p>
+<p class='verse'><span class='speaker'>V.</span> Now and ever and unto ages of ages. Amen.</p>
+<h2>The Symbol of Faith</h2>
+<p class='rubric'>If the Office of the Typica is being served before Vespers with the Divine Liturgy of St. John Chrysostom (on the Feast of Annunciation, March 25) or Vespers with the Divine Liturgy of St. Basil the Great (on the eves of Nativity and Theophany, and on Holy Thursday and Holy Saturday), the Creed is omitted.</p>
+<p>I believe in one God, the Father almighty; Maker of heaven and earth, and of all things visible and invisible.</p>
+<p>And in one Lord Jesus Christ, the Son of God, the Only-Begotten, begotten of the Father before all ages. Light of Light, true God of true God; begotten, not made; of one essence with the Father, by Whom all things were made; Who for us men and for our salvation came down from heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man. And He was crucified for us under Pontius Pilate, and suffered, and was buried. And the third day He rose again, according to the Scriptures, and ascended into heaven, and sits at the right hand of the Father; and He shall come again with glory to judge the living and the dead; Whose Kingdom shall have no end.</p>
+<p>And in the Holy Spirit, the Lord, the Giver of Life, Who proceeds from the Father, Who with the Father and the Son together is worshiped and glorified; Who spoke by the Prophets.</p>
+<p>In One, Holy, Catholic, and Apostolic Church. I acknowledge one baptism for the remission of sins. I look for the resurrection of the dead, and the life of the world to come. Amen.</p>
+<p>Loose, remit, and pardon, O God, our sins both voluntary and involuntary, in thought, word, or deed, in knowledge or in ignorance, committed by day or by night, of the mind or of the intention: forgive them all, for Thou art good and lovest mankind.</p>
+<p>Our Father, Who art in heaven, hallowed be Thy Name; Thy Kingdom come; Thy will be done on earth, as it is in heaven. Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil.</p>
+<p><span class='spk spk-priest'>Priest:</span> For Thine is the Kingdom, and the power, and the glory of the Father, and of the Son, and of the Holy Spirit, now and ever and unto ages of ages.</p>
+<p><span class='spk spk-reader'>Reader:</span> Amen.</p>
+<p class='rubric'>If it is a Feast of the Lord, the Kontakion is sung here. But if there is also a saint celebrated on this day, the Kontakion of the saint is sung first, followed by Glory… now and ever… and the Kontakion of the Feast.</p>
+<p class='rubric'>On Sundays, if there is no Feast, only the Hypakoë in the appointed tone is sung.</p>
+<p class='rubric'>On all other days, if there is no Feast, the Kontakion of the Transfiguration is sung first, followed by the Kontakion of the day, and then the Kontakion of the church (the Kontakion of the saint of the date, if desired), followed by Glory… With the saints, give rest… Now and ever… Steadfast protectress of Christians… If the church is dedicated to a Feast of the Lord, the Kontakion of the church is sung first, then of the day, then of the saint of the date. Or the Kontakion of the church, if it is dedicated to the Theotokos.</p>
+<div id='typika-kontakion'><!--TYPICA-KONTAKION--></div>
+<p><span class='spk spk-reader'>Reader:</span> Lord, have mercy. (40x)</p>
+<p>O most Holy Trinity, Might one in essence, Kingdom undivided, the Cause of all good, have mercy even on me, a sinner. Confirm and instruct my heart and take away from me every defilement. Enlighten my mind that I may ever glorify, praise, and adore Thee, saying: One is holy, One is the Lord Jesus Christ, to the glory of God the Father. Amen.</p>
+<p>Blessed be the Name of the Lord, henceforth and forevermore! (3x)</p>
+<p>Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen.</p>
+<h2>Psalm 33</h2>
+<p>I will bless the Lord at all times; His praise shall continually be in my mouth. My soul makes its boast in the Lord; let the afflicted hear and be glad. O magnify the Lord with me, and let us exalt His Name together! I sought the Lord, and He answered me, and delivered my from all my fears. Look to Him and be radiant; so your faces shall never be ashamed. This poor man cried, and the Lord heard him, and saved him out of all his troubles. The angel of the Lord encamps around those who fear Him, and delivers them. O taste and see that the Lord is good! Happy is the man who takes refuge in Him! O fear the Lord, you His saints, for those who fear Him have no want! The rich suffer want and hunger; but those who seek the Lord lack no good thing. Come, O sons, listen to me, I will teach you the fear of the Lord. What man is there who desires life, and covets many days, that he may enjoy good? Keep your tongue from evil, and your lips from speaking deceit. Depart from evil, and do good; seek peace, and pursue it. The eyes of the Lord are toward the righteous, and His ears toward their cry. The face of the Lord is against evildoers, to cut off the remembrance of them from the earth. When the righteous cry for help, the Lord hears, and delivers them out of all their troubles. The Lord is near to the brokenhearted, and saves the crushed in spirit. Many are the afflictions of the righteous; but the Lord delivers him out of them all. He keeps all his bones; not one of them is broken. Evil shall slay the wicked; and those who hate the righteous will be condemned. The Lord redeems the life of His servants; none of those who take refuge in Him will be condemned.</p>
+<p>Glory to the Father, and to the Son, and to the Holy Spirit, now and ever and unto ages of ages. Amen.</p>
+<p>Lord, have mercy. (3x)</p>
+<p>In the Name of the Lord, Father, bless.</p>
+<p class='rubric'>And the priest gives the appropriate dismissal for the day.</p>
+<hr class='sep'>
+<h2>The Kontakia Printed in the Horologion</h2>
+<p class='rubric'>The Kontakion of the Transfiguration and the Kontakia for each day of the week are presented here, pointed according to the Obikhod (L&#x27;vov/Bakhmetev) tones.</p>
+<p class='label'>Kontakion of the Transfiguration, Tone 7</p><p>On the mountain Thou wast transfigured, O Christ God,<br>and Thy Disciples beheld Thy glory as far as they could see it;<br>so that when they would behold Thee crucified,<br>they would understand that Thy suffering was voluntary,<br>and would proclaim to the world<br>that Thou art truly the Radiance of the Father.</p>
+<p class='label'>On Monday: The Bodiless Hosts — Kontakion, Tone 2</p><p>Commanders of God&#x27;s armies<br>and ministers of the divine glory,<br>princes of the bodiless angels<br>and guides of mankind;<br>ask for what is good for us, and for great mercy,<br>O Supreme Commanders of the Bodiless Hosts.</p>
+<p class='label'>On Tuesday: St. John the Forerunner — Kontakion, Tone 2</p><p>O Prophet of God and Forerunner of Grace,<br>we have found thy head as a sacred rose.<br>Therefore we always receive healings from it,<br>and, as in times past, now thou preachest repentance to the world.</p>
+<p class='label'>On Wednesday and Friday: The Holy Cross — Kontakion, Tone 4</p><p>As Thou wast voluntarily raised upon the Cross for our sake,<br>grant mercy to those who are called by Thy Name, O Christ God;<br>make all Orthodox Christians glad by Thy power,<br>granting them victories over their adversaries<br>by bestowing on them the invincible trophy, Thy weapon of peace!</p>
+<p class='label'>On Thursday: The Holy Apostles — Kontakion, Tone 2</p><p>Today Christ the Rock glorified with highest honor<br>Peter, the rock of faith and leader of the apostles,<br>together with Paul and the company of the Twelve,<br>whose memory we celebrate with eagerness of faith,<br>giving glory to the One Who gave glory to them.</p>
+<p class='label'>St. Nicholas — Kontakion, Tone 3</p><p>Thou didst appear as a priest in Myra, O Saint Nicholas,<br>fulfilling the Gospel of Christ, O venerable one;<br>thou didst lay down thy life for thy people<br>and didst rescue the innocent from death.<br>Therefore, thou hast been blest as a great initiate of the grace of God.</p>
+<p class='rubric'>Then, on every day except Sunday: Glory to the Father, and to the Son, and to the Holy Spirit.</p>
+<p class='label'>Kontakion of the Departed, Tone 8</p><p>With the saints give rest, O Christ, to the souls of Thy servants,<br>where there is neither sickness nor sorrow, and no more sighing,<br>but life everlasting!</p>
+<p>Now and ever and unto ages of ages. Amen.</p>
+<p class='rubric'>On weekdays, the following Kontakion is used:</p>
+<p class='label'>Kontakion, Tone 6</p><p>Steadfast Protectress of Christians,<br>constant Advocate before the Creator;<br>despise not the entreating cries of us sinners,<br>but in thy goodness come speedily to help us who call on thee in faith!<br>Hasten to hear our petition and to intercede for us, O Theotokos,<br>for thou dost always protect those who honor thee!</p>
+<p class='rubric'>But on Saturdays, this Kontakion is used instead:</p>
+<p class='label'>Kontakion of All Saints, Tone 8</p><p>The universe offers Thee the God-bearing Martyrs<br>as the first fruits of creation, O Lord and Creator.<br>By their prayers keep Thy Church, Thy habitation, in abiding peace<br>through the Theotokos, O most Merciful One!</p>
+<script>
+var readingSource = 'oca', bgVersion = 'KJV';
+function _savePref(k,v){ try{ if(window.ServicePrefs) ServicePrefs.save(k,v); }catch(e){} }
+// The single scripture-readings dropdown: 'oca' shows the OCA (NKJV)
+// text; any other value is a BibleGateway translation.
+function applyReadingPrefs(){
+  document.querySelectorAll('.reading-oca').forEach(e=>e.style.display = readingSource==='oca' ? '' : 'none');
+  document.querySelectorAll('.reading-bg').forEach(e=>e.style.display =
+    (readingSource==='bg' && e.dataset.version===bgVersion) ? '' : 'none');
+  // A runtime-added translation's divs do not exist until its fetch
+  // finishes; until then, show the OCA text rather than a blank reading.
+  if(readingSource==='bg' && !document.querySelector('.reading-bg[data-version="'+bgVersion+'"]')){
+    document.querySelectorAll('.reading-oca').forEach(e=>e.style.display = '');
+  }
+  var rs = document.querySelector('.readings-select');
+  if(rs){
+    var want = readingSource==='oca' ? 'oca' : bgVersion;
+    if(rs.querySelector('option[value="'+want+'"]')) rs.value = want;
+  }
+}
+function setScriptureReading(v){
+  if(v === '__add__'){
+    // "+ Add New Translation" was picked: put the select back on the
+    // current reading and open the app's add-a-translation flow. The
+    // sentinel is never saved as a translation.
+    applyReadingPrefs();
+    if(window.ServiceApp) ServiceApp.addTranslation();
+    return;
+  }
+  if(v === 'oca'){ readingSource = 'oca'; }
+  else { readingSource = 'bg'; bgVersion = v; }
+  applyReadingPrefs();
+  _savePref('source', readingSource === 'oca' ? 'oca' : 'biblegateway');
+  _savePref('version', bgVersion);
+}
+// Adds a translation fetched in the app (Nov 24, 2026): version is the
+// BibleGateway version code, label is the display name (the code itself
+// for runtime-added versions), and texts maps each reading's data-ref to
+// the joined verse text, or null when BibleGateway has no text for that
+// reading in this version. For each ref it builds a .reading-bg div by
+// cloning the reading's .reading-oca div (so the speaker markup matches
+// exactly) and replacing the text after the speaker span. Unavailable
+// readings get the Vespers-style fallback (a rubric + the OCA text).
+// Idempotent — the app re-adds its saved translations on every page load.
+function addTranslation(version, label, texts){
+  // Add the option to the dropdown, alphabetically by label among the
+  // translation options, before the "__add__" sentinel.
+  var rs = document.querySelector('.readings-select');
+  if(rs && !rs.querySelector('option[value="'+version+'"]')){
+    var o = document.createElement('option');
+    o.value = version;
+    o.textContent = label;
+    var sentinel = rs.querySelector('option[value="__add__"]');
+    var placed = false;
+    for(var i=0; i<rs.options.length; i++){
+      var opt = rs.options[i];
+      if(opt.value === 'oca' || opt.value === '__add__') continue;
+      if(label.localeCompare(opt.text) < 0){ rs.add(o, opt); placed = true; break; }
+    }
+    if(!placed){
+      if(sentinel) rs.add(o, sentinel);
+      else rs.add(o);
+    }
+  }
+  // Build a .reading-bg div for each reading.
+  Object.keys(texts).forEach(function(ref){
+    var oca = null, lastBg = null, exists = false;
+    document.querySelectorAll('.reading-oca').forEach(function(d){
+      if(d.dataset.ref === ref) oca = d;
+    });
+    if(!oca) return;
+    document.querySelectorAll('.reading-bg').forEach(function(d){
+      if(d.dataset.ref === ref){
+        if(d.dataset.version === version) exists = true;
+        lastBg = d;
+      }
+    });
+    if(exists) return;
+    var div = oca.cloneNode(true);
+    div.className = 'reading-bg';
+    div.dataset.version = version;
+    div.dataset.ref = ref;
+    div.style.display = 'none';
+    var text = texts[ref];
+    if(text){
+      // Replace the text after the speaker span with the new text.
+      var p = div.querySelector('p');
+      if(p){
+        var span = p.querySelector('span');
+        var afterSpan = false;
+        Array.prototype.slice.call(p.childNodes).forEach(function(n){
+          if(n === span){ afterSpan = true; return; }
+          if(afterSpan) p.removeChild(n);
+        });
+        p.appendChild(document.createTextNode(' ' + text));
+      }
+    } else {
+      // Unavailable: Vespers-style fallback — rubric + the OCA text
+      // (the clone already holds the OCA spoken paragraph).
+      var rub = document.createElement('p');
+      rub.className = 'rubric';
+      rub.textContent = 'BibleGateway (' + label + ') text not available for this reading; showing the OCA text.';
+      div.insertBefore(rub, div.firstChild);
+    }
+    if(lastBg) lastBg.after(div);
+    else oca.after(div);
+  });
+  // Append Sources lines after the Sources h2, then select the new version.
+  var srcH2 = null;
+  document.querySelectorAll('h2').forEach(function(h){ if(h.textContent === 'Sources') srcH2 = h; });
+  if(srcH2){
+    Object.keys(texts).forEach(function(ref){
+      var line = ref + ': Source: BibleGateway (' + label + '). Same OCA pericope, different translation. (Added in the app.)';
+      var dup = false;
+      document.querySelectorAll('p.rubric').forEach(function(p){ if(p.textContent === line) dup = true; });
+      if(dup) return;
+      var insertAfter = srcH2, n = srcH2.nextSibling;
+      while(n){
+        if(n.nodeType === 1){
+          if(n.tagName === 'P' && n.classList.contains('rubric')){ insertAfter = n; n = n.nextSibling; }
+          else break;
+        } else n = n.nextSibling;
+      }
+      var rub2 = document.createElement('p');
+      rub2.className = 'rubric';
+      rub2.textContent = line;
+      insertAfter.after(rub2);
+    });
+  }
+  setScriptureReading(version);
+}
+// Compatibility wrappers for the app, which calls these from
+// applySavedPrefs and resetReadingPrefs: setReadingSource('oca') selects
+// the OCA text; setReadingSource('bg' or 'biblegateway') selects the saved
+// translation — bgVersion, which starts at the KJV default when none has
+// been saved. setBgVersion(v) selects that translation.
+function setReadingSource(src){
+  if(src === 'oca'){ setScriptureReading('oca'); }
+  else { setScriptureReading(bgVersion); }
+}
+function setBgVersion(v){ setScriptureReading(v); }
+var silentMode = 'summary';
+function applySilentPrefs(){
+  document.querySelectorAll('.silent-off').forEach(e=>e.style.display = silentMode==='summary' ? '' : 'none');
+  document.querySelectorAll('.silent-on').forEach(e=>e.style.display = silentMode==='full' ? '' : 'none');
+  document.querySelectorAll('.pray-btn').forEach(b=>b.classList.toggle('active', b.dataset.mode===silentMode));
+}
+function setSilentPrayers(m){ silentMode = m; applySilentPrefs(); _savePref('silent', m); }
+var thirdMode = 'beatitudes';
+function applyThirdPrefs(){
+  document.querySelectorAll('.third-ps94').forEach(e=>e.style.display = thirdMode==='ps94' ? '' : 'none');
+  document.querySelectorAll('.third-beatitudes').forEach(e=>e.style.display = thirdMode==='beatitudes' ? '' : 'none');
+  document.querySelectorAll('.third-btn').forEach(b=>b.classList.toggle('active', b.dataset.third===thirdMode));
+}
+function setThirdAntiphon(m){ thirdMode = m; applyThirdPrefs(); _savePref('third', m); }
+function toggleOpts(btn){ var p=document.getElementById('opts-panel'); if(!p) return; var open=p.style.display!=='none'; p.style.display=open?'none':'block'; btn.innerHTML=open?'⚙ Service options ▸':'⚙ Service options ▾'; }
+document.addEventListener('DOMContentLoaded', function(){ applyReadingPrefs(); applySilentPrefs(); applyThirdPrefs(); });
+</script>
+
+<script>
+var typikaDay = null;
+var typikaDays = null;
+function typikaDefaultDay(){
+  var sel = document.getElementById('typika-day-select');
+  if(!sel || !sel.options.length) return null;
+  var today = new Date(); today.setHours(0,0,0,0);
+  for(var i=0;i<sel.options.length;i++){
+    var d = new Date(sel.options[i].value + 'T00:00:00');
+    if(d >= today) return sel.options[i].value;
+  }
+  return sel.options[sel.options.length-1].value;
+}
+function setTypikaDay(date, save){
+  typikaDay = date;
+  var sel = document.getElementById('typika-day-select');
+  if(sel) sel.value = date;
+  if(save){
+    try{ if(window.ServicePrefs && ServicePrefs.save) ServicePrefs.save('typika_day', date); }catch(e){}
+    try{ if(window.ServiceApp && ServiceApp.typikaReload){ ServiceApp.typikaReload(); return; } }catch(e){}
+  }
+  typikaApplyDay(date);
+}
+function typikaApplyDay(date){
+  function apply(){
+    var frag = typikaDays && typikaDays[date];
+    var r = document.getElementById('typika-readings');
+    var k = document.getElementById('typika-kontakion');
+    if(r) r.innerHTML = frag ? frag.readings : '';
+    if(k) k.innerHTML = frag ? frag.kontakion : '';
+    try{ if(window.setPatron && typeof patronMode !== 'undefined') setPatron(patronMode); }catch(e){}
+    try{ if(window.setReadingSource && typeof readingSource !== 'undefined') setReadingSource(readingSource); }catch(e){}
+  }
+  if(typikaDays){ apply(); return; }
+  fetch('typika-days.json').then(function(resp){ return resp.json(); }).then(function(j){
+    typikaDays = j.days || j; apply();
+  }).catch(function(){});
+}
+document.addEventListener('DOMContentLoaded', function(){
+  var native = false;
+  try{ native = !!(window.ServiceApp && ServiceApp.typikaReload); }catch(e){}
+  if(!native){
+    var d = typikaDefaultDay();
+    if(d) setTypikaDay(d, false);
+  }
+});
+</script>
+<footer>Text: Typika, Orthodox Church in America — OCA Horologion, The Office of the Typica (2022), Octoechos period<br>Built Dec 2, 2026 at Philip's direction as a single page with a Day selector (not per-day pages). Repeat counts compacted per house style: “(40x)” for “(forty times)”, “(3x)” for “(thrice)”; chant cadence marks removed, line breaks kept; “worshiped” for “worshipped”. The Horologion's footnotes are shown as rubrics. On Sundays the Kontakion slot gives the Hypakoë rubric (the Hypakoë is in the Octoechos, named not printed, as in the Matins pages). For December 24 the readings slot is left to the rubric (the Royal Hours carry their own readings) and the Kontakion is the Forefeast Kontakion from the Royal Hours page.</footer></body></html>
