@@ -739,6 +739,7 @@ function applySavedPrefs(){
   call('setReadingSource', 'source');
   call('setSilentPrayers', 'silent');
   call('setThirdAntiphon', 'third');
+  call('setPsalter', 'psalter');
   call('setComplinePriest', 'compline_priest');
   call('setComplineNight', 'compline_night');
   call('setComplineEphraim', 'compline_ephraim');
@@ -910,6 +911,8 @@ function isDefaultState(){
   if (silent !== null && silent !== 'summary') return false;
   const third = P.get('page_third');
   if (third !== null && third !== 'beatitudes') return false;
+  const psalter = P.get('page_psalter');
+  if (psalter !== null && psalter !== 'htm') return false;
   return true;
 }
 function complineDefaultState(){
@@ -921,6 +924,8 @@ function complineDefaultState(){
   if (ephraim !== null && ephraim !== 'omit') return false;
   const ins = P.get('page_compline_insert');
   if (ins && ins !== 'none') return false;
+  const psalter = P.get('page_psalter');
+  if (psalter !== null && psalter !== 'htm') return false;
   return true;
 }
 function typikaDefaultState(){
@@ -935,6 +940,8 @@ function typikaDefaultState(){
   if (patron !== null && patron !== 'st-innocent') return false;
   const source = P.get('page_source');
   if (source !== null && source !== 'oca') return false;
+  const psalter = P.get('page_psalter');
+  if (psalter !== null && psalter !== 'htm') return false;
   return true;
 }
 function printCurrent(){
@@ -946,6 +953,10 @@ function onPdf(){
   if (cur.kind === 'day') def = isDefaultState();
   else if (cur.kind === 'prayer' && isCompline(cur.item)) def = complineDefaultState();
   else if (cur.kind === 'prayer' && isTypika(cur.item)) def = typikaDefaultState();
+  else if (cur.kind === 'prayer' && (cur.file === 'prayer-morning-prayers.html' || cur.file === 'prayer-preparation-for-holy-communion.html')){
+    const psalter = P.get('page_psalter');
+    if (psalter !== null && psalter !== 'htm') def = false;
+  }
   if (def) window.open(cur.file.replace(/\.html$/, '.pdf'), '_blank');
   else printCurrent();
 }
@@ -1024,7 +1035,7 @@ function showSectionsDialog(){
   }})));
 }
 function resetReadingPrefs(){
-  for (const k of ['page_source','page_version','page_patron','page_silent','page_third'])
+  for (const k of ['page_source','page_version','page_patron','page_silent','page_third','page_psalter'])
     P.del(k);
   try{
     const win = frame().contentWindow;
@@ -1032,6 +1043,7 @@ function resetReadingPrefs(){
     if (typeof win.setReadingSource === 'function') win.setReadingSource('oca');
     if (typeof win.setSilentPrayers === 'function') win.setSilentPrayers('summary');
     if (typeof win.setThirdAntiphon === 'function') win.setThirdAntiphon('beatitudes');
+    if (typeof win.setPsalter === 'function') win.setPsalter('htm');
   }catch(e){}
   toast('Reading options reset to defaults');
 }
