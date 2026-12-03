@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:51:31Z",
+  "generated": "2026-12-03T19:27:19Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -236,19 +236,22 @@
       "title": "Akathist to All Saints of North America",
       "short_title": "All Saints of North America",
       "category": "saint",
-      "file": "akathist-all-north-american-saints.html"
+      "file": "akathist-all-north-american-saints.html",
+      "listen": "https://www.youtube.com/watch?v=h_iu5duWdTA"
     },
     {
       "title": "Akathist to St. Herman of Alaska",
       "short_title": "St. Herman of Alaska",
       "category": "saint",
-      "file": "akathist-st-herman-of-alaska.html"
+      "file": "akathist-st-herman-of-alaska.html",
+      "listen": "https://www.youtube.com/watch?v=dugfv5rq0F0"
     },
     {
       "title": "Akathist to St. Innocent of Moscow",
       "short_title": "St. Innocent of Moscow",
       "category": "saint",
-      "file": "akathist-st-innocent-of-moscow.html"
+      "file": "akathist-st-innocent-of-moscow.html",
+      "listen": "https://www.youtube.com/watch?v=lHHVghrnviE"
     },
     {
       "title": "Akathist to St. Jacob of Alaska",
@@ -273,7 +276,8 @@
       "title": "Akathist to Our Lady of Sitka",
       "short_title": "Our Lady of Sitka",
       "category": "theotokos",
-      "file": "akathist-our-lady-of-sitka.html"
+      "file": "akathist-our-lady-of-sitka.html",
+      "listen": "https://www.youtube.com/watch?v=r0wzaOmXN6I"
     },
     {
       "title": "Akathist Hymn of Forgiveness Sunday",
@@ -310,19 +314,22 @@
       "title": "The Akathist Hymn to Saint Innocent of Moscow",
       "short_title": "St. Innocent of Moscow (Life)",
       "category": "saint",
-      "file": "akathist-st-innocent-life.html"
+      "file": "akathist-st-innocent-life.html",
+      "listen": "https://www.youtube.com/watch?v=eiDoshROVek"
     },
     {
       "title": "Akathist to the Spiritual Ladder, the Precious Cross",
       "short_title": "Elevation of the Cross",
       "category": "cross",
-      "file": "akathist-elevation-of-the-cross.html"
+      "file": "akathist-elevation-of-the-cross.html",
+      "listen": "https://www.youtube.com/watch?v=V-t7HW1V9Mk"
     },
     {
       "title": "Akathist Hymn to the Spiritual Ladder, the Precious Cross",
       "short_title": "The Precious Cross",
       "category": "cross",
-      "file": "akathist-precious-cross.html"
+      "file": "akathist-precious-cross.html",
+      "listen": "https://www.youtube.com/watch?v=fzNY0MFRxcg"
     },
     {
       "title": "Akathist Hymn to the Most Holy Theotokos",
@@ -349,7 +356,8 @@
       "title": "Akathist to St. Panteleimon the Great Martyr",
       "short_title": "St. Panteleimon the Great Martyr",
       "category": "saint",
-      "file": "akathist-st-panteleimon.html"
+      "file": "akathist-st-panteleimon.html",
+      "listen": "https://www.youtube.com/watch?v=rB_vgfukts8"
     },
     {
       "title": "Akathist to the Guardian Angel",
@@ -362,7 +370,8 @@
       "title": "Akathist to the Holy Apostle James the Brother of the Lord",
       "short_title": "St. James the Brother of the Lord",
       "category": "saint",
-      "file": "akathist-st-james-brother-of-the-lord.html"
+      "file": "akathist-st-james-brother-of-the-lord.html",
+      "listen": "https://www.youtube.com/watch?v=IgHuw1EH8tI"
     },
     {
       "title": "Akathist to St. Daniel the Prophet",
@@ -374,37 +383,43 @@
       "title": "Akathist to St. Elizabeth the New Martyr",
       "short_title": "St. Elizabeth the New Martyr",
       "category": "saint",
-      "file": "akathist-st-elizabeth-new-martyr.html"
+      "file": "akathist-st-elizabeth-new-martyr.html",
+      "listen": "https://www.youtube.com/watch?v=bpZaAY2O5hY"
     },
     {
       "title": "Akathist to the Mother of God, Nurturer of Children",
       "short_title": "Theotokos, Nurturer of Children",
       "category": "theotokos",
-      "file": "akathist-theotokos-nurturer-of-children.html"
+      "file": "akathist-theotokos-nurturer-of-children.html",
+      "listen": "https://www.youtube.com/watch?v=j8akRC9IJ5c"
     },
     {
       "title": "Akathist to St. Tikhon, Patriarch of Moscow",
       "short_title": "St. Tikhon, Patriarch of Moscow",
       "category": "saint",
-      "file": "akathist-st-tikhon-patriarch-of-moscow.html"
+      "file": "akathist-st-tikhon-patriarch-of-moscow.html",
+      "listen": "https://www.youtube.com/watch?v=lTVg2XUnVv8"
     },
     {
       "title": "Akathist Hymn to Saint John, Forerunner and Baptist of the Lord",
       "short_title": "St. John the Forerunner",
       "category": "saint",
-      "file": "akathist-st-john-the-forerunner.html"
+      "file": "akathist-st-john-the-forerunner.html",
+      "listen": "https://www.youtube.com/watch?v=b347arETZ_k"
     },
     {
       "title": "Akathist to the Holy Apostle Andrew the First-Called",
       "short_title": "St. Andrew the First-Called",
       "category": "saint",
-      "file": "akathist-st-andrew-first-called.html"
+      "file": "akathist-st-andrew-first-called.html",
+      "listen": "https://www.youtube.com/watch?v=5B8TwDayF8A"
     },
     {
       "title": "Akathist Hymn to the Theotokos, the Inexhaustible Cup",
       "short_title": "Theotokos, the Inexhaustible Cup",
       "category": "theotokos",
-      "file": "akathist-theotokos-inexhaustible-cup.html"
+      "file": "akathist-theotokos-inexhaustible-cup.html",
+      "listen": "https://www.youtube.com/watch?v=r3xAsgHavQE"
     },
     {
       "title": "Akathist to Our Sweetest Lord Jesus",
@@ -429,13 +444,15 @@
       "title": "Akathist Hymn to the Holy Myrrhbearers",
       "short_title": "Holy Myrrhbearers",
       "category": "saint",
-      "file": "akathist-holy-myrrhbearers.html"
+      "file": "akathist-holy-myrrhbearers.html",
+      "listen": "https://www.youtube.com/watch?v=iFjXII8lpC8"
     },
     {
       "title": "Akathist to the Righteous Joachim and Anna",
       "short_title": "Sts. Joachim and Anna",
       "category": "saint",
-      "file": "akathist-joachim-and-anna.html"
+      "file": "akathist-joachim-and-anna.html",
+      "listen": "https://www.youtube.com/watch?v=itN-gNFacPY"
     },
     {
       "title": "Akathist Commemorating Three Holy Hierarchs: Basil the Great, Gregory the Theologian, John Chrysostom",
@@ -447,19 +464,22 @@
       "title": "Akathist to the Holy Apostle and Evangelist Matthew",
       "short_title": "St. Matthew",
       "category": "saint",
-      "file": "akathist-st-matthew.html"
+      "file": "akathist-st-matthew.html",
+      "listen": "https://www.youtube.com/watch?v=a0k_wuyvXPg"
     },
     {
       "title": "Akathist to Saint Anthony the Great",
       "short_title": "St. Anthony the Great",
       "category": "saint",
-      "file": "akathist-st-anthony-the-great.html"
+      "file": "akathist-st-anthony-the-great.html",
+      "listen": "https://www.youtube.com/watch?v=Gyoxt9xrrP4"
     },
     {
       "title": "Akathist Hymn to Our Father among the Saints Alexis of Wilkes-Barre",
       "short_title": "St. Alexis of Wilkes-Barre",
       "category": "saint",
-      "file": "akathist-st-alexis-of-wilkes-barre.html"
+      "file": "akathist-st-alexis-of-wilkes-barre.html",
+      "listen": "https://www.youtube.com/watch?v=1ZBqvxPZU14"
     },
     {
       "title": "Akathist to Saint John of Chicago",
@@ -489,19 +509,22 @@
       "title": "Akathist to St. John the Theologian, Evangelist and Apostle",
       "short_title": "St. John the Theologian",
       "category": "saint",
-      "file": "akathist-st-john-the-theologian.html"
+      "file": "akathist-st-john-the-theologian.html",
+      "listen": "https://www.youtube.com/watch?v=ZK9Bs74WrnA"
     },
     {
       "title": "Akathist Hymn to Saint John of Kronstadt",
       "short_title": "St. John of Kronstadt",
       "category": "saint",
-      "file": "akathist-st-john-of-kronstadt.html"
+      "file": "akathist-st-john-of-kronstadt.html",
+      "listen": "https://www.youtube.com/watch?v=ygBMhMVg_zE"
     },
     {
       "title": "Akathist to Saint Paisios the Athonite",
       "short_title": "St. Paisios the Athonite",
       "category": "saint",
-      "file": "akathist-st-paisios-the-athonite.html"
+      "file": "akathist-st-paisios-the-athonite.html",
+      "listen": "https://www.youtube.com/watch?v=g_gJ8HPSSW0"
     },
     {
       "title": "Akathist to St. Maximos the Hut-Burner",
@@ -519,7 +542,8 @@
       "title": "Akathist Hymn to the Righteous Joseph, the Betrothed of the All-holy Virgin Mary",
       "short_title": "Joseph the Betrothed",
       "category": "saint",
-      "file": "akathist-st-joseph-the-betrothed.html"
+      "file": "akathist-st-joseph-the-betrothed.html",
+      "listen": "https://www.youtube.com/watch?v=ffMKKqVL3W8"
     },
     {
       "title": "Akathist to St. Raphael of Brooklyn",
@@ -537,37 +561,43 @@
       "title": "Akathist to Saints Peter and Paul",
       "short_title": "Peter and Paul",
       "category": "saint",
-      "file": "akathist-ss-peter-and-paul.html"
+      "file": "akathist-ss-peter-and-paul.html",
+      "listen": "https://www.youtube.com/watch?v=v-pO-uWIE7Y"
     },
     {
       "title": "Akathist to St. Demetrius the Myrrh-Streamer",
       "short_title": "Demetrios the Great Martyr",
       "category": "saint",
-      "file": "akathist-st-demetrios-the-great-martyr.html"
+      "file": "akathist-st-demetrios-the-great-martyr.html",
+      "listen": "https://www.youtube.com/watch?v=AyhmT4_eo6o"
     },
     {
       "title": "Akathist Hymn to Saint Mary Magdalene, Equal of the Apostles",
       "short_title": "Mary Magdalene",
       "category": "saint",
-      "file": "akathist-st-mary-magdalene.html"
+      "file": "akathist-st-mary-magdalene.html",
+      "listen": "https://www.youtube.com/watch?v=CwLIAsTTnqE"
     },
     {
       "title": "Akathist to St. Nektarios, Wonderworker of Aegina",
       "short_title": "Nektarios of Aegina",
       "category": "saint",
-      "file": "akathist-st-nektarios-of-aegina.html"
+      "file": "akathist-st-nektarios-of-aegina.html",
+      "listen": "https://www.youtube.com/watch?v=jNgFzRWyjfw"
     },
     {
       "title": "Akathist to Saint Xenia of St. Petersburg",
       "short_title": "Xenia of St. Petersburg",
       "category": "saint",
-      "file": "akathist-st-xenia-of-st-petersburg.html"
+      "file": "akathist-st-xenia-of-st-petersburg.html",
+      "listen": "https://www.youtube.com/watch?v=mM5H0UYAEAw"
     },
     {
       "title": "Akathist to the Most Holy Theotokos in Honor of Her Dormition",
       "short_title": "Dormition of the Theotokos",
       "category": "theotokos",
-      "file": "akathist-dormition-of-the-theotokos.html"
+      "file": "akathist-dormition-of-the-theotokos.html",
+      "listen": "https://www.youtube.com/watch?v=SlTS9-SBY2U"
     },
     {
       "title": "Akathist to St. Charalampos the Hieromartyr of Magnesia",
@@ -579,7 +609,8 @@
       "title": "Akathist to Righteous Simeon the God-Receiver and Righteous Anna the Prophetess",
       "short_title": "Simeon and Anna",
       "category": "saint",
-      "file": "akathist-ss-simeon-and-anna.html"
+      "file": "akathist-ss-simeon-and-anna.html",
+      "listen": "https://www.youtube.com/watch?v=c6h0_BkSEno"
     },
     {
       "title": "Akathist to St. Sophrony of Essex",
@@ -603,13 +634,15 @@
       "title": "Akathist to St. Nikiforos the Leper and Wonderworker",
       "short_title": "Nikiforos the Leper",
       "category": "saint",
-      "file": "akathist-st-nikiforos-the-leper.html"
+      "file": "akathist-st-nikiforos-the-leper.html",
+      "listen": "https://www.youtube.com/watch?v=lqtXTJXm7iw"
     },
     {
       "title": "Akathist to St. Sophia and Her Daughters Faith, Hope and Love",
       "short_title": "Sophia, Faith, Hope and Love",
       "category": "saint",
-      "file": "akathist-st-sophia-faith-hope-and-love.html"
+      "file": "akathist-st-sophia-faith-hope-and-love.html",
+      "listen": "https://www.youtube.com/watch?v=_YfhhdluCZY"
     },
     {
       "title": "Akathist Hymn to the Holy Twelve Apostles",
@@ -621,25 +654,29 @@
       "title": "Akathist to Martyr Varus and the Blessed Cleopatra and John",
       "short_title": "Varus the Martyr",
       "category": "saint",
-      "file": "akathist-st-varus-the-martyr.html"
+      "file": "akathist-st-varus-the-martyr.html",
+      "listen": "https://www.youtube.com/watch?v=Q-HOLAjRJ24"
     },
     {
       "title": "Akathist to Jesus, Light to Those in Darkness",
       "short_title": "Light to Those in Darkness",
       "category": "lord",
-      "file": "akathist-light-to-those-in-darkness.html"
+      "file": "akathist-light-to-those-in-darkness.html",
+      "listen": "https://www.youtube.com/watch?v=DlqgYjcKQWY"
     },
     {
       "title": "Akathist to the Life-bearing Tomb of Christ",
       "short_title": "Life-bearing Tomb",
       "category": "lord",
-      "file": "akathist-life-bearing-tomb.html"
+      "file": "akathist-life-bearing-tomb.html",
+      "listen": "https://www.youtube.com/watch?v=DohLNsMR9Wg"
     },
     {
       "title": "Akathist to the Divine Passion of Christ",
       "short_title": "Divine Passion",
       "category": "lord",
-      "file": "akathist-divine-passion.html"
+      "file": "akathist-divine-passion.html",
+      "listen": "https://www.youtube.com/watch?v=E1JQNc4x0nw"
     },
     {
       "title": "Akathist Hymn of Intercessory Prayer",
@@ -651,13 +688,15 @@
       "title": "Akathist Hymn to the Ascension of our Lord Jesus Christ",
       "short_title": "The Ascension",
       "category": "feast",
-      "file": "akathist-ascension.html"
+      "file": "akathist-ascension.html",
+      "listen": "https://www.youtube.com/watch?v=6gerS2zgs4c"
     },
     {
       "title": "Akathist to Saints Raphael, Nicholas and Irene",
       "short_title": "Ss. Raphael, Nicholas and Irene",
       "category": "saint",
-      "file": "akathist-ss-raphael-nicholas-and-irene.html"
+      "file": "akathist-ss-raphael-nicholas-and-irene.html",
+      "listen": "https://www.youtube.com/watch?v=-elAan4N0w0"
     },
     {
       "title": "Akathist Hymn to the Holy Great Martyr Euphemia the All-Praised",
@@ -685,7 +724,8 @@
     },
     {
       "title": "Annunciation Paraklesis \u2014 Reader\u2019s Service",
-      "file": "paraklesis-annunciation-paraklesis-readers.html"
+      "file": "paraklesis-annunciation-paraklesis-readers.html",
+      "listen": "https://www.youtube.com/watch?v=mOpn8ZIVykw"
     }
   ],
   "prayers": [
@@ -713,7 +753,8 @@
       "title": "Small Compline",
       "short_title": "Small Compline",
       "category": "Daily Prayers",
-      "file": "prayer-small-compline.html"
+      "file": "prayer-small-compline.html",
+      "listen": "https://www.youtube.com/watch?v=97ZD5QJePhE"
     },
     {
       "title": "The Order of Preparation for Holy Communion",
@@ -763,7 +804,8 @@
       "title": "The Paschal Hours",
       "short_title": "The Paschal Hours",
       "category": "Other Prayers",
-      "file": "prayer-paschal-hours.html"
+      "file": "prayer-paschal-hours.html",
+      "listen": "https://www.youtube.com/watch?v=VinfC7jiMkM"
     },
     {
       "title": "Troparia and Kontakia from the Pentecostarion",
@@ -787,7 +829,8 @@
       "title": "Typika",
       "short_title": "Typika",
       "category": "Daily Prayers",
-      "file": "prayer-typika.html"
+      "file": "prayer-typika.html",
+      "listen": "https://www.youtube.com/watch?v=_wPAG-KdxMg"
     }
   ],
   "canons": [
@@ -828,7 +871,8 @@
     {
       "title": "Canon for St. Lazarus",
       "short_title": "St. Lazarus",
-      "file": "canon-canon-for-st-lazarus.html"
+      "file": "canon-canon-for-st-lazarus.html",
+      "listen": "https://www.youtube.com/watch?v=DfegAuQutJQ"
     }
   ],
   "typika_days": "typika-days.json"
