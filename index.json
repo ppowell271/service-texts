@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T22:38:26Z",
+  "generated": "2026-12-04T05:44:13Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -818,6 +818,12 @@
       "short_title": "Order for Reading Canons and Akathists",
       "category": "Other Prayers",
       "file": "prayer-order-for-reading-canons-and-akathists.html"
+    },
+    {
+      "title": "How to Pray an Akathist",
+      "short_title": "How to Pray an Akathist",
+      "category": "Other Prayers",
+      "file": "prayer-how-to-pray-an-akathist.html"
     },
     {
       "title": "Prayer of Azariah",
