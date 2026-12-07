@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T07:42:03Z",
+  "generated": "2026-12-07T08:21:01Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -20,7 +20,8 @@
         "vespers": "antiochian-2026-11-15-vespers.html",
         "matins": "antiochian-2026-11-15-matins.html",
         "liturgy": "antiochian-2026-11-15-liturgy.html"
-      }
+      },
+      "readers_sheet": "2026-11-15-readers-sheet.html"
     },
     {
       "date": "2026-11-22",
@@ -41,7 +42,8 @@
         "vespers": "antiochian-2026-11-22-vespers.html",
         "matins": "antiochian-2026-11-22-matins.html",
         "liturgy": "antiochian-2026-11-22-liturgy.html"
-      }
+      },
+      "readers_sheet": "2026-11-22-readers-sheet.html"
     },
     {
       "date": "2026-11-29",
@@ -62,7 +64,8 @@
         "vespers": "antiochian-2026-11-29-vespers.html",
         "matins": "antiochian-2026-11-29-matins.html",
         "liturgy": "antiochian-2026-11-29-liturgy.html"
-      }
+      },
+      "readers_sheet": "2026-11-29-readers-sheet.html"
     },
     {
       "date": "2026-12-06",
@@ -83,7 +86,8 @@
         "vespers": "antiochian-2026-12-06-vespers.html",
         "matins": "antiochian-2026-12-06-matins.html",
         "liturgy": "antiochian-2026-12-06-liturgy.html"
-      }
+      },
+      "readers_sheet": "2026-12-06-readers-sheet.html"
     },
     {
       "date": "2026-12-13",
@@ -99,7 +103,8 @@
         "ninth": "2026-12-13-ninth-hour.html",
         "third_sixth": "2026-12-13-third-sixth-hours.html"
       },
-      "matins": "2026-12-13-matins.html"
+      "matins": "2026-12-13-matins.html",
+      "readers_sheet": "2026-12-13-readers-sheet.html"
     },
     {
       "date": "2026-12-20",
@@ -115,7 +120,8 @@
         "ninth": "2026-12-20-ninth-hour.html",
         "third_sixth": "2026-12-20-third-sixth-hours.html"
       },
-      "matins": "2026-12-20-matins.html"
+      "matins": "2026-12-20-matins.html",
+      "readers_sheet": "2026-12-20-readers-sheet.html"
     }
   ],
   "feasts": [
@@ -125,7 +131,8 @@
       "tone": 4,
       "type": "feast",
       "liturgy": "2026-11-13-liturgy.html",
-      "vespers": "2026-11-13-vespers.html"
+      "vespers": "2026-11-13-vespers.html",
+      "readers_sheet": "2026-11-13-readers-sheet.html"
     },
     {
       "date": "2026-11-14",
@@ -133,7 +140,8 @@
       "tone": 6,
       "type": "feast",
       "liturgy": "2026-11-14-liturgy.html",
-      "vespers": "2026-11-14-vespers.html"
+      "vespers": "2026-11-14-vespers.html",
+      "readers_sheet": "2026-11-14-readers-sheet.html"
     },
     {
       "date": "2026-11-16",
@@ -141,7 +149,8 @@
       "tone": 4,
       "type": "feast",
       "liturgy": "2026-11-16-liturgy.html",
-      "vespers": "2026-11-16-vespers.html"
+      "vespers": "2026-11-16-vespers.html",
+      "readers_sheet": "2026-11-16-readers-sheet.html"
     },
     {
       "date": "2026-11-21",
@@ -157,7 +166,8 @@
       "tone": 4,
       "type": "feast",
       "liturgy": "2026-11-30-liturgy.html",
-      "vespers": "2026-11-30-vespers.html"
+      "vespers": "2026-11-30-vespers.html",
+      "readers_sheet": "2026-11-30-readers-sheet.html"
     },
     {
       "date": "2026-12-04",
@@ -165,7 +175,8 @@
       "tone": 2,
       "type": "feast",
       "liturgy": "2026-12-04-liturgy.html",
-      "vespers": "2026-12-04-vespers.html"
+      "vespers": "2026-12-04-vespers.html",
+      "readers_sheet": "2026-12-04-readers-sheet.html"
     },
     {
       "date": "2026-12-05",
@@ -173,7 +184,8 @@
       "tone": 5,
       "type": "feast",
       "liturgy": "2026-12-05-liturgy.html",
-      "vespers": "2026-12-05-vespers.html"
+      "vespers": "2026-12-05-vespers.html",
+      "readers_sheet": "2026-12-05-readers-sheet.html"
     },
     {
       "date": "2026-12-07",
@@ -181,7 +193,8 @@
       "tone": 1,
       "type": "feast",
       "liturgy": "2026-12-07-liturgy.html",
-      "vespers": "2026-12-07-vespers.html"
+      "vespers": "2026-12-07-vespers.html",
+      "readers_sheet": "2026-12-07-readers-sheet.html"
     },
     {
       "date": "2026-12-09",
@@ -189,7 +202,8 @@
       "tone": 4,
       "type": "feast",
       "liturgy": "2026-12-09-liturgy.html",
-      "vespers": "2026-12-09-vespers.html"
+      "vespers": "2026-12-09-vespers.html",
+      "readers_sheet": "2026-12-09-readers-sheet.html"
     },
     {
       "date": "2026-12-21",
@@ -197,7 +211,8 @@
       "tone": 4,
       "type": "feast",
       "liturgy": "2026-12-21-liturgy.html",
-      "vespers": "2026-12-21-vespers.html"
+      "vespers": "2026-12-21-vespers.html",
+      "readers_sheet": "2026-12-21-readers-sheet.html"
     },
     {
       "date": "2026-12-22",
@@ -205,7 +220,8 @@
       "tone": 1,
       "type": "feast",
       "liturgy": "2026-12-22-liturgy.html",
-      "vespers": "2026-12-22-vespers.html"
+      "vespers": "2026-12-22-vespers.html",
+      "readers_sheet": "2026-12-22-readers-sheet.html"
     },
     {
       "date": "2026-12-23",
@@ -213,7 +229,8 @@
       "tone": 4,
       "type": "feast",
       "liturgy": "2026-12-23-liturgy.html",
-      "vespers": "2026-12-23-vespers.html"
+      "vespers": "2026-12-23-vespers.html",
+      "readers_sheet": "2026-12-23-readers-sheet.html"
     },
     {
       "date": "2026-12-24",
@@ -228,7 +245,8 @@
       "tone": 2,
       "type": "feast",
       "liturgy": "2026-12-26-liturgy.html",
-      "vespers": "2026-12-26-vespers.html"
+      "vespers": "2026-12-26-vespers.html",
+      "readers_sheet": "2026-12-26-readers-sheet.html"
     }
   ],
   "akathists": [
