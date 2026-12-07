@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T08:28:13Z",
+  "generated": "2026-12-07T19:43:41Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -158,7 +158,8 @@
       "tone": 1,
       "type": "feast",
       "liturgy": "2026-11-21-liturgy.html",
-      "vespers": "2026-11-21-vespers.html"
+      "vespers": "2026-11-21-vespers.html",
+      "readers_sheet": "2026-11-21-readers-sheet.html"
     },
     {
       "date": "2026-11-30",
