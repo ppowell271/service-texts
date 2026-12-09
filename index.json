@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T17:58:26Z",
+  "generated": "2026-12-09T18:05:48Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -104,6 +104,11 @@
         "third_sixth": "2026-12-13-third-sixth-hours.html"
       },
       "matins": "2026-12-13-matins.html",
+      "antiochian": {
+        "vespers": "antiochian-2026-12-13-vespers.html",
+        "matins": "antiochian-2026-12-13-matins.html",
+        "liturgy": "antiochian-2026-12-13-liturgy.html"
+      },
       "readers_sheet": "2026-12-13-readers-sheet.html"
     },
     {
