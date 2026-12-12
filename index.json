@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T18:05:48Z",
+  "generated": "2026-12-12T17:59:14Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -127,6 +127,23 @@
       },
       "matins": "2026-12-20-matins.html",
       "readers_sheet": "2026-12-20-readers-sheet.html"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "30th Sunday after Pentecost",
+      "tone": 5,
+      "type": "sunday",
+      "liturgy": "2026-12-27-liturgy.html",
+      "vespers": "2026-12-27-vespers.html",
+      "hours": {
+        "first": "2026-12-27-first-hour.html",
+        "third": "2026-12-27-third-hour.html",
+        "sixth": "2026-12-27-sixth-hour.html",
+        "ninth": "2026-12-27-ninth-hour.html",
+        "third_sixth": "2026-12-27-third-sixth-hours.html"
+      },
+      "matins": "2026-12-27-matins.html",
+      "readers_sheet": "2026-12-27-readers-sheet.html"
     }
   ],
   "feasts": [
@@ -253,6 +270,15 @@
       "liturgy": "2026-12-26-liturgy.html",
       "vespers": "2026-12-26-vespers.html",
       "readers_sheet": "2026-12-26-readers-sheet.html"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "The Circumcision of our Lord and Savior Jesus Christ",
+      "tone": 8,
+      "type": "feast",
+      "liturgy": "2027-01-01-liturgy.html",
+      "vespers": "2027-01-01-vespers.html",
+      "readers_sheet": "2027-01-01-readers-sheet.html"
     }
   ],
   "akathists": [
