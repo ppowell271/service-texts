@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T19:29:07Z",
+  "generated": "2026-12-16T17:59:06Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -144,6 +144,23 @@
       },
       "matins": "2026-12-27-matins.html",
       "readers_sheet": "2026-12-27-readers-sheet.html"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "31st Sunday after Pentecost",
+      "tone": 6,
+      "type": "sunday",
+      "liturgy": "2027-01-03-liturgy.html",
+      "vespers": "2027-01-03-vespers.html",
+      "hours": {
+        "first": "2027-01-03-first-hour.html",
+        "third": "2027-01-03-third-hour.html",
+        "sixth": "2027-01-03-sixth-hour.html",
+        "ninth": "2027-01-03-ninth-hour.html",
+        "third_sixth": "2027-01-03-third-sixth-hours.html"
+      },
+      "matins": "2027-01-03-matins.html",
+      "readers_sheet": "2027-01-03-readers-sheet.html"
     }
   ],
   "feasts": [
