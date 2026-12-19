@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T18:14:12Z",
+  "generated": "2026-12-19T17:59:22Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -166,6 +166,39 @@
       },
       "matins": "2027-01-03-matins.html",
       "readers_sheet": "2027-01-03-readers-sheet.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "32nd Sunday after Pentecost",
+      "tone": 7,
+      "type": "sunday",
+      "liturgy": "2027-01-10-liturgy.html",
+      "vespers": "2027-01-10-vespers.html",
+      "hours": {
+        "first": "2027-01-10-first-hour.html",
+        "third": "2027-01-10-third-hour.html",
+        "sixth": "2027-01-10-sixth-hour.html",
+        "ninth": "2027-01-10-ninth-hour.html",
+        "third_sixth": "2027-01-10-third-sixth-hours.html"
+      },
+      "matins": "2027-01-10-matins.html"
+    },
+    {
+      "date": "2027-01-17",
+      "title": "33rd Sunday after Pentecost",
+      "tone": 8,
+      "type": "sunday",
+      "liturgy": "2027-01-17-liturgy.html",
+      "vespers": "2027-01-17-vespers.html",
+      "hours": {
+        "first": "2027-01-17-first-hour.html",
+        "third": "2027-01-17-third-hour.html",
+        "sixth": "2027-01-17-sixth-hour.html",
+        "ninth": "2027-01-17-ninth-hour.html",
+        "third_sixth": "2027-01-17-third-sixth-hours.html"
+      },
+      "matins": "2027-01-17-matins.html",
+      "readers_sheet": "2027-01-17-readers-sheet.html"
     }
   ],
   "feasts": [
