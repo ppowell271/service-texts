@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T17:59:22Z",
+  "generated": "2026-12-19T18:11:38Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -148,6 +148,11 @@
         "third_sixth": "2026-12-27-third-sixth-hours.html"
       },
       "matins": "2026-12-27-matins.html",
+      "antiochian": {
+        "vespers": "antiochian-2026-12-27-vespers.html",
+        "matins": "antiochian-2026-12-27-matins.html",
+        "liturgy": "antiochian-2026-12-27-liturgy.html"
+      },
       "readers_sheet": "2026-12-27-readers-sheet.html"
     },
     {
@@ -181,7 +186,8 @@
         "ninth": "2027-01-10-ninth-hour.html",
         "third_sixth": "2027-01-10-third-sixth-hours.html"
       },
-      "matins": "2027-01-10-matins.html"
+      "matins": "2027-01-10-matins.html",
+      "readers_sheet": "2027-01-10-readers-sheet.html"
     },
     {
       "date": "2027-01-17",
