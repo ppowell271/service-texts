@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T14:58:35Z",
+  "generated": "2026-12-30T14:58:57Z",
   "sundays": [
     {
       "date": "2026-11-15",
@@ -343,6 +343,24 @@
       "liturgy": "2027-01-01-liturgy.html",
       "vespers": "2027-01-01-vespers.html",
       "readers_sheet": "2027-01-01-readers-sheet.html"
+    },
+    {
+      "date": "2027-01-18",
+      "title": "Sts",
+      "tone": 4,
+      "type": "feast",
+      "liturgy": "2027-01-18-liturgy.html",
+      "vespers": "2027-01-18-vespers.html",
+      "readers_sheet": "2027-01-18-readers-sheet.html"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "Ven. Maximus the Confessor",
+      "tone": 4,
+      "type": "feast",
+      "liturgy": "2027-01-21-liturgy.html",
+      "vespers": "2027-01-21-vespers.html",
+      "readers_sheet": "2027-01-21-readers-sheet.html"
     }
   ],
   "akathists": [
